@@ -6,3 +6,18 @@ This year, I have worked on several C programming projects that helped me become
 
 Outside of computer science, working as a Starbucks barista for more than three years helped me develop teamwork, communication, organization, and problem-solving skills. I have also taken on leadership responsibilities through volunteer work at St. Thomas More Church. As I continue at UIC, my goal is to keep improving my software development skills and gain internship experience where I can contribute to real projects, learn from experienced developers, and grow as a software engineer.
 
+
+
+
+
+## My Projects
+
+### [Totalistic Cellular Automaton](https://github.com/kejao3/totalistic-cellular-automaton)
+A simulation developed in C that demonstrates how 65 cells evolve over multiple generations using different rules.
+
+**Skills:** C, arrays, loops, algorithms, and debugging.
+
+### [Food Web Analysis](https://github.com/kejao3/food-web-analysis)
+A C program that models predator-prey relationships within an ecosystem using dynamically allocated structures.
+
+**Skills:** C, pointers, structures, and memory management.
